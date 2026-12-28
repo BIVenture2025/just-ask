@@ -1,0 +1,30 @@
+/// Answers of the first round with one mark. @param versionName Version 1 or Version 2. @param markCode the mark as stored.
+function 'Local.FirstRound' =
+		( versionName : STRING, markCode : STRING ) =>
+			CALCULATE ( COUNTROWS ( Answer ), KEEPFILTERS ( Answer[Asked] = "First" ), KEEPFILTERS ( Answer[Version] = versionName ), KEEPFILTERS ( Answer[Mark Code] = markCode ) )
+	lineageTag: 6ba80518-55a2-5b1f-8342-8ea60d73f9ef
+
+/// Answers to the number questions with one mark, all three rounds. @param versionName Version 1 or Version 2. @param markCode the mark as stored.
+function 'Local.NumberRounds' =
+		( versionName : STRING, markCode : STRING ) =>
+			CALCULATE ( COUNTROWS ( Answer ), KEEPFILTERS ( Question[Asks A Number] = 1 ), KEEPFILTERS ( Answer[Version] = versionName ), KEEPFILTERS ( Answer[Mark Code] = markCode ) ) + 0
+	lineageTag: 73f4633b-a958-5947-ab61-89e518d36fb4
+
+/// What one version said to a number question in one round, in short. @param versionName Version 1 or Version 2. @param roundName First, Second or Third.
+function 'Local.Said' =
+		( versionName : STRING, roundName : STRING ) =>
+			CALCULATE ( MAX ( Answer[In Short] ), KEEPFILTERS ( Question[Asks A Number] = 1 ), Answer[Version] = versionName, Answer[Asked] = roundName )
+	lineageTag: 964e3900-d735-5b91-ad58-bd6e6dd8a9c5
+
+/// Orange for a wrong answer, grey for no answer. @param versionName Version 1 or Version 2. @param roundName First, Second or Third.
+function 'Local.SaidColour' =
+		( versionName : STRING, roundName : STRING ) =>
+			SWITCH ( CALCULATE ( MAX ( Answer[Mark Code] ), Answer[Version] = versionName, Answer[Asked] = roundName ), "WRONG", [Colour Bad], "NO ANSWER", [Colour Muted], [Colour Quiet] )
+	lineageTag: a1caf95d-f233-524f-840f-74f00ea18553
+
+/// Middle waiting time of the first round, seconds. @param versionName Version 1 or Version 2.
+function 'Local.Wait' =
+		( versionName : STRING ) =>
+			CALCULATE ( MEDIAN ( Answer[Wait] ), KEEPFILTERS ( Answer[Asked] = "First" ), KEEPFILTERS ( Answer[Version] = versionName ) )
+	lineageTag: e55852c0-c17b-5373-bee7-336e2143886c
+

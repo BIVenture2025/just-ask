@@ -1,0 +1,7 @@
+mcs.metadata:
+  componentName: Floor Leaflets
+  description: Six safety leaflets for the shop floor. Noise, lifting, slips, machines, vehicles and lift trucks.
+kind: KnowledgeSourceConfiguration
+source:
+  kind: SharePointSearchSource
+  site: https://YOUR-TENANT.sharepoint.com/sites/FactoryFloor/Floor%20Leaflets

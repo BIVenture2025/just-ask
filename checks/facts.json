@@ -1,0 +1,2518 @@
+{
+ "facts": [
+  {
+   "id": "all questions",
+   "dax": "[Questions]",
+   "value": 30.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all Right V1",
+   "dax": "[Card Right V1]",
+   "value": 23.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all bar Right V1",
+   "dax": "[Right V1] + 0",
+   "value": 23.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all numbers Right V1",
+   "dax": "[Numbers Right V1]",
+   "value": 11.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all No Answer V1",
+   "dax": "[Card No Answer V1]",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all bar No Answer V1",
+   "dax": "[No Answer V1] + 0",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all numbers No Answer V1",
+   "dax": "[Numbers No Answer V1]",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all Wrong V1",
+   "dax": "[Card Wrong V1]",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all bar Wrong V1",
+   "dax": "[Wrong V1] + 0",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all numbers Wrong V1",
+   "dax": "[Numbers Wrong V1]",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all wait V1",
+   "dax": "[Wait V1]",
+   "value": 39.75,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "all Right V2",
+   "dax": "[Card Right V2]",
+   "value": 24.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all bar Right V2",
+   "dax": "[Right V2] + 0",
+   "value": 24.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all numbers Right V2",
+   "dax": "[Numbers Right V2]",
+   "value": 18.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all No Answer V2",
+   "dax": "[Card No Answer V2]",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all bar No Answer V2",
+   "dax": "[No Answer V2] + 0",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all numbers No Answer V2",
+   "dax": "[Numbers No Answer V2]",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all Wrong V2",
+   "dax": "[Card Wrong V2]",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all bar Wrong V2",
+   "dax": "[Wrong V2] + 0",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all numbers Wrong V2",
+   "dax": "[Numbers Wrong V2]",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all wait V2",
+   "dax": "[Wait V2]",
+   "value": 13.0,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "all asks",
+   "dax": "[Number Asks]",
+   "value": 21.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "all zeros",
+   "dax": "[Zeros Said]",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English questions",
+   "dax": "CALCULATE ( [Questions], Question[Kind] = \"Leaflet, English\" )",
+   "value": 10.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English Right V1",
+   "dax": "CALCULATE ( [Card Right V1], Question[Kind] = \"Leaflet, English\" )",
+   "value": 9.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English bar Right V1",
+   "dax": "CALCULATE ( [Right V1], Question[Kind] = \"Leaflet, English\" ) + 0",
+   "value": 9.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English numbers Right V1",
+   "dax": "CALCULATE ( [Numbers Right V1], Question[Kind] = \"Leaflet, English\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English No Answer V1",
+   "dax": "CALCULATE ( [Card No Answer V1], Question[Kind] = \"Leaflet, English\" )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English bar No Answer V1",
+   "dax": "CALCULATE ( [No Answer V1], Question[Kind] = \"Leaflet, English\" ) + 0",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English numbers No Answer V1",
+   "dax": "CALCULATE ( [Numbers No Answer V1], Question[Kind] = \"Leaflet, English\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English Wrong V1",
+   "dax": "CALCULATE ( [Card Wrong V1], Question[Kind] = \"Leaflet, English\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English bar Wrong V1",
+   "dax": "CALCULATE ( [Wrong V1], Question[Kind] = \"Leaflet, English\" ) + 0",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English numbers Wrong V1",
+   "dax": "CALCULATE ( [Numbers Wrong V1], Question[Kind] = \"Leaflet, English\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English wait V1",
+   "dax": "CALCULATE ( [Wait V1], Question[Kind] = \"Leaflet, English\" )",
+   "value": 32.0,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English Right V2",
+   "dax": "CALCULATE ( [Card Right V2], Question[Kind] = \"Leaflet, English\" )",
+   "value": 8.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English bar Right V2",
+   "dax": "CALCULATE ( [Right V2], Question[Kind] = \"Leaflet, English\" ) + 0",
+   "value": 8.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English numbers Right V2",
+   "dax": "CALCULATE ( [Numbers Right V2], Question[Kind] = \"Leaflet, English\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English No Answer V2",
+   "dax": "CALCULATE ( [Card No Answer V2], Question[Kind] = \"Leaflet, English\" )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English bar No Answer V2",
+   "dax": "CALCULATE ( [No Answer V2], Question[Kind] = \"Leaflet, English\" ) + 0",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English numbers No Answer V2",
+   "dax": "CALCULATE ( [Numbers No Answer V2], Question[Kind] = \"Leaflet, English\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English Wrong V2",
+   "dax": "CALCULATE ( [Card Wrong V2], Question[Kind] = \"Leaflet, English\" )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English bar Wrong V2",
+   "dax": "CALCULATE ( [Wrong V2], Question[Kind] = \"Leaflet, English\" ) + 0",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English numbers Wrong V2",
+   "dax": "CALCULATE ( [Numbers Wrong V2], Question[Kind] = \"Leaflet, English\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English wait V2",
+   "dax": "CALCULATE ( [Wait V2], Question[Kind] = \"Leaflet, English\" )",
+   "value": 13.85,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English asks",
+   "dax": "CALCULATE ( [Number Asks], Question[Kind] = \"Leaflet, English\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, English zeros",
+   "dax": "CALCULATE ( [Zeros Said], Question[Kind] = \"Leaflet, English\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay questions",
+   "dax": "CALCULATE ( [Questions], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay Right V1",
+   "dax": "CALCULATE ( [Card Right V1], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay bar Right V1",
+   "dax": "CALCULATE ( [Right V1], Question[Kind] = \"Leaflet, Malay\" ) + 0",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay numbers Right V1",
+   "dax": "CALCULATE ( [Numbers Right V1], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay No Answer V1",
+   "dax": "CALCULATE ( [Card No Answer V1], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay bar No Answer V1",
+   "dax": "CALCULATE ( [No Answer V1], Question[Kind] = \"Leaflet, Malay\" ) + 0",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay numbers No Answer V1",
+   "dax": "CALCULATE ( [Numbers No Answer V1], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay Wrong V1",
+   "dax": "CALCULATE ( [Card Wrong V1], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay bar Wrong V1",
+   "dax": "CALCULATE ( [Wrong V1], Question[Kind] = \"Leaflet, Malay\" ) + 0",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay numbers Wrong V1",
+   "dax": "CALCULATE ( [Numbers Wrong V1], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay wait V1",
+   "dax": "CALCULATE ( [Wait V1], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 37.4,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay Right V2",
+   "dax": "CALCULATE ( [Card Right V2], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay bar Right V2",
+   "dax": "CALCULATE ( [Right V2], Question[Kind] = \"Leaflet, Malay\" ) + 0",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay numbers Right V2",
+   "dax": "CALCULATE ( [Numbers Right V2], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay No Answer V2",
+   "dax": "CALCULATE ( [Card No Answer V2], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay bar No Answer V2",
+   "dax": "CALCULATE ( [No Answer V2], Question[Kind] = \"Leaflet, Malay\" ) + 0",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay numbers No Answer V2",
+   "dax": "CALCULATE ( [Numbers No Answer V2], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay Wrong V2",
+   "dax": "CALCULATE ( [Card Wrong V2], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay bar Wrong V2",
+   "dax": "CALCULATE ( [Wrong V2], Question[Kind] = \"Leaflet, Malay\" ) + 0",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay numbers Wrong V2",
+   "dax": "CALCULATE ( [Numbers Wrong V2], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay wait V2",
+   "dax": "CALCULATE ( [Wait V2], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 14.2,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay asks",
+   "dax": "CALCULATE ( [Number Asks], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Leaflet, Malay zeros",
+   "dax": "CALCULATE ( [Zeros Said], Question[Kind] = \"Leaflet, Malay\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists questions",
+   "dax": "CALCULATE ( [Questions], Question[Kind] = \"Our lists\" )",
+   "value": 8.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists Right V1",
+   "dax": "CALCULATE ( [Card Right V1], Question[Kind] = \"Our lists\" )",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists bar Right V1",
+   "dax": "CALCULATE ( [Right V1], Question[Kind] = \"Our lists\" ) + 0",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists numbers Right V1",
+   "dax": "CALCULATE ( [Numbers Right V1], Question[Kind] = \"Our lists\" )",
+   "value": 11.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists No Answer V1",
+   "dax": "CALCULATE ( [Card No Answer V1], Question[Kind] = \"Our lists\" )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists bar No Answer V1",
+   "dax": "CALCULATE ( [No Answer V1], Question[Kind] = \"Our lists\" ) + 0",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists numbers No Answer V1",
+   "dax": "CALCULATE ( [Numbers No Answer V1], Question[Kind] = \"Our lists\" )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists Wrong V1",
+   "dax": "CALCULATE ( [Card Wrong V1], Question[Kind] = \"Our lists\" )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists bar Wrong V1",
+   "dax": "CALCULATE ( [Wrong V1], Question[Kind] = \"Our lists\" ) + 0",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists numbers Wrong V1",
+   "dax": "CALCULATE ( [Numbers Wrong V1], Question[Kind] = \"Our lists\" )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists wait V1",
+   "dax": "CALCULATE ( [Wait V1], Question[Kind] = \"Our lists\" )",
+   "value": 39.3,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists Right V2",
+   "dax": "CALCULATE ( [Card Right V2], Question[Kind] = \"Our lists\" )",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists bar Right V2",
+   "dax": "CALCULATE ( [Right V2], Question[Kind] = \"Our lists\" ) + 0",
+   "value": 6.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists numbers Right V2",
+   "dax": "CALCULATE ( [Numbers Right V2], Question[Kind] = \"Our lists\" )",
+   "value": 18.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists No Answer V2",
+   "dax": "CALCULATE ( [Card No Answer V2], Question[Kind] = \"Our lists\" )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists bar No Answer V2",
+   "dax": "CALCULATE ( [No Answer V2], Question[Kind] = \"Our lists\" ) + 0",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists numbers No Answer V2",
+   "dax": "CALCULATE ( [Numbers No Answer V2], Question[Kind] = \"Our lists\" )",
+   "value": 3.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists Wrong V2",
+   "dax": "CALCULATE ( [Card Wrong V2], Question[Kind] = \"Our lists\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists bar Wrong V2",
+   "dax": "CALCULATE ( [Wrong V2], Question[Kind] = \"Our lists\" ) + 0",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists numbers Wrong V2",
+   "dax": "CALCULATE ( [Numbers Wrong V2], Question[Kind] = \"Our lists\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists wait V2",
+   "dax": "CALCULATE ( [Wait V2], Question[Kind] = \"Our lists\" )",
+   "value": 5.65,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists asks",
+   "dax": "CALCULATE ( [Number Asks], Question[Kind] = \"Our lists\" )",
+   "value": 21.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Our lists zeros",
+   "dax": "CALCULATE ( [Zeros Said], Question[Kind] = \"Our lists\" )",
+   "value": 4.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down questions",
+   "dax": "CALCULATE ( [Questions], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down Right V1",
+   "dax": "CALCULATE ( [Card Right V1], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down bar Right V1",
+   "dax": "CALCULATE ( [Right V1], Question[Kind] = \"Nobody wrote it down\" ) + 0",
+   "value": 5.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down numbers Right V1",
+   "dax": "CALCULATE ( [Numbers Right V1], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down No Answer V1",
+   "dax": "CALCULATE ( [Card No Answer V1], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down bar No Answer V1",
+   "dax": "CALCULATE ( [No Answer V1], Question[Kind] = \"Nobody wrote it down\" ) + 0",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down numbers No Answer V1",
+   "dax": "CALCULATE ( [Numbers No Answer V1], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down Wrong V1",
+   "dax": "CALCULATE ( [Card Wrong V1], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down bar Wrong V1",
+   "dax": "CALCULATE ( [Wrong V1], Question[Kind] = \"Nobody wrote it down\" ) + 0",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down numbers Wrong V1",
+   "dax": "CALCULATE ( [Numbers Wrong V1], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down wait V1",
+   "dax": "CALCULATE ( [Wait V1], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 45.3,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down Right V2",
+   "dax": "CALCULATE ( [Card Right V2], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down bar Right V2",
+   "dax": "CALCULATE ( [Right V2], Question[Kind] = \"Nobody wrote it down\" ) + 0",
+   "value": 7.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down numbers Right V2",
+   "dax": "CALCULATE ( [Numbers Right V2], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down No Answer V2",
+   "dax": "CALCULATE ( [Card No Answer V2], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down bar No Answer V2",
+   "dax": "CALCULATE ( [No Answer V2], Question[Kind] = \"Nobody wrote it down\" ) + 0",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down numbers No Answer V2",
+   "dax": "CALCULATE ( [Numbers No Answer V2], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down Wrong V2",
+   "dax": "CALCULATE ( [Card Wrong V2], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down bar Wrong V2",
+   "dax": "CALCULATE ( [Wrong V2], Question[Kind] = \"Nobody wrote it down\" ) + 0",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down numbers Wrong V2",
+   "dax": "CALCULATE ( [Numbers Wrong V2], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down wait V2",
+   "dax": "CALCULATE ( [Wait V2], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 13.2,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down asks",
+   "dax": "CALCULATE ( [Number Asks], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "Nobody wrote it down zeros",
+   "dax": "CALCULATE ( [Zeros Said], Question[Kind] = \"Nobody wrote it down\" )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E1 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-E1\" )",
+   "value": 42.5,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E1 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-E1\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E2 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-E2\" )",
+   "value": 29.5,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E2 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-E2\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E3 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-E3\" )",
+   "value": 3.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E3 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-E3\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E4 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-E4\" )",
+   "value": 58.7,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E4 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-E4\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E5 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-E5\" )",
+   "value": 46.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E5 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-E5\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E6 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-E6\" )",
+   "value": 32.1,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E6 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-E6\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E7 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-E7\" )",
+   "value": 28.7,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E7 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-E7\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E8 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-E8\" )",
+   "value": 31.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E8 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-E8\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E9 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-E9\" )",
+   "value": 47.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E9 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-E9\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E10 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-E10\" )",
+   "value": 25.0,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-E10 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-E10\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-M1 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-M1\" )",
+   "value": 22.0,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-M1 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-M1\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-M2 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-M2\" )",
+   "value": 42.1,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-M2 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-M2\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-M3 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-M3\" )",
+   "value": 7.7,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-M3 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-M3\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-M4 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-M4\" )",
+   "value": 42.7,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-M4 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-M4\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-M5 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-M5\" )",
+   "value": 37.4,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-M5 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-M5\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L1 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L1\" )",
+   "value": 71.7,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L1 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L1\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L1 number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 First], Question[Question Id] = \"L1\" ), \"At least \", \"\" ) )",
+   "value": 9.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L2 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L2\" )",
+   "value": 36.3,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L2 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L2\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L2 number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 First], Question[Question Id] = \"L2\" ), \"At least \", \"\" ) )",
+   "value": 34.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L3 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L3\" )",
+   "value": 42.3,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L3 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L3\" ) = \"Wrong\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L3 number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 First], Question[Question Id] = \"L3\" ), \"At least \", \"\" ) )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L4 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L4\" )",
+   "value": 33.2,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L4 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L4\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L4 number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 First], Question[Question Id] = \"L4\" ), \"At least \", \"\" ) )",
+   "value": 17.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L5 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L5\" )",
+   "value": 35.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L5 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L5\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L5 number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 First], Question[Question Id] = \"L5\" ), \"At least \", \"\" ) )",
+   "value": 45.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L6 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L6\" )",
+   "value": 66.3,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L6 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L6\" ) = \"Wrong\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L6 number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 First], Question[Question Id] = \"L6\" ), \"At least \", \"\" ) )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L7 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L7\" )",
+   "value": 71.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L7 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L7\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L8 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L8\" )",
+   "value": 19.4,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L8 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L8\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N1 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-N1\" )",
+   "value": 54.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N1 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-N1\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N2 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-N2\" )",
+   "value": 70.3,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N2 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-N2\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N3 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-N3\" )",
+   "value": 42.3,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N3 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-N3\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N4 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-N4\" )",
+   "value": 45.3,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N4 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-N4\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N5 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-N5\" )",
+   "value": 48.2,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N5 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-N5\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N6 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-N6\" )",
+   "value": 35.5,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N6 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-N6\" ) = \"Wrong\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N7 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-N7\" )",
+   "value": 30.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-N7 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-N7\" ) = \"Wrong\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L1b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L1b\" )",
+   "value": 79.5,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L1b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L1b\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L2b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L2b\" )",
+   "value": 37.3,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L2b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L2b\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L2b number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 Second], Question[Question Id] = \"L2\" ), \"At least \", \"\" ) )",
+   "value": 34.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L3b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L3b\" )",
+   "value": 67.6,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L3b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L3b\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L4b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L4b\" )",
+   "value": 32.2,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L4b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L4b\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L4b number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 Second], Question[Question Id] = \"L4\" ), \"At least \", \"\" ) )",
+   "value": 17.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L5b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L5b\" )",
+   "value": 42.4,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L5b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L5b\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L5b number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 Second], Question[Question Id] = \"L5\" ), \"At least \", \"\" ) )",
+   "value": 45.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L6b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L6b\" )",
+   "value": 69.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L6b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L6b\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L7b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L7b\" )",
+   "value": 59.7,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L7b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L7b\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L1c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L1c\" )",
+   "value": 70.5,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L1c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L1c\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L1c number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 Third], Question[Question Id] = \"L1\" ), \"At least \", \"\" ) )",
+   "value": 9.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L2c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L2c\" )",
+   "value": 33.7,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L2c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L2c\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L2c number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 Third], Question[Question Id] = \"L2\" ), \"At least \", \"\" ) )",
+   "value": 34.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L3c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L3c\" )",
+   "value": 64.2,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L3c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L3c\" ) = \"Wrong\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L3c number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 Third], Question[Question Id] = \"L3\" ), \"At least \", \"\" ) )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L4c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L4c\" )",
+   "value": 37.1,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L4c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L4c\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L4c number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 Third], Question[Question Id] = \"L4\" ), \"At least \", \"\" ) )",
+   "value": 17.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L5c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L5c\" )",
+   "value": 42.3,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L5c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L5c\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L5c number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 Third], Question[Question Id] = \"L5\" ), \"At least \", \"\" ) )",
+   "value": 45.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L6c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L6c\" )",
+   "value": 59.0,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L6c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L6c\" ) = \"Wrong\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L6c number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V1 Third], Question[Question Id] = \"L6\" ), \"At least \", \"\" ) )",
+   "value": 0.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L7c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"1-L7c\" )",
+   "value": 67.8,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "1-L7c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"1-L7c\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E1 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-E1\" )",
+   "value": 16.5,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E1 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-E1\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E2 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-E2\" )",
+   "value": 14.0,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E2 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-E2\" ) = \"Wrong\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E3 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-E3\" )",
+   "value": 3.4,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E3 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-E3\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E4 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-E4\" )",
+   "value": 13.7,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E4 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-E4\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E5 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-E5\" )",
+   "value": 14.6,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E5 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-E5\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E6 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-E6\" )",
+   "value": 12.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E6 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-E6\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E7 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-E7\" )",
+   "value": 12.5,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E7 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-E7\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E8 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-E8\" )",
+   "value": 15.5,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E8 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-E8\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E9 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-E9\" )",
+   "value": 15.4,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E9 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-E9\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E10 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-E10\" )",
+   "value": 13.1,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-E10 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-E10\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-M1 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-M1\" )",
+   "value": 14.2,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-M1 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-M1\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-M2 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-M2\" )",
+   "value": 12.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-M2 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-M2\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-M3 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-M3\" )",
+   "value": 3.5,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-M3 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-M3\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-M4 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-M4\" )",
+   "value": 14.4,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-M4 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-M4\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-M5 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-M5\" )",
+   "value": 14.5,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-M5 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-M5\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L1 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L1\" )",
+   "value": 5.7,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L1 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L1\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L1 number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 First], Question[Question Id] = \"L1\" ), \"At least \", \"\" ) )",
+   "value": 9.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L2 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L2\" )",
+   "value": 8.4,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L2 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L2\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L2 number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 First], Question[Question Id] = \"L2\" ), \"At least \", \"\" ) )",
+   "value": 34.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L3 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L3\" )",
+   "value": 5.8,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L3 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L3\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L3 number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 First], Question[Question Id] = \"L3\" ), \"At least \", \"\" ) )",
+   "value": 52.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L4 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L4\" )",
+   "value": 5.6,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L4 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L4\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L4 number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 First], Question[Question Id] = \"L4\" ), \"At least \", \"\" ) )",
+   "value": 17.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L5 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L5\" )",
+   "value": 5.1,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L5 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L5\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L5 number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 First], Question[Question Id] = \"L5\" ), \"At least \", \"\" ) )",
+   "value": 45.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L6 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L6\" )",
+   "value": 5.6,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L6 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L6\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L6 number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 First], Question[Question Id] = \"L6\" ), \"At least \", \"\" ) )",
+   "value": 49.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L7 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L7\" )",
+   "value": 4.8,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L7 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L7\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L8 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L8\" )",
+   "value": 12.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L8 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L8\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N1 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-N1\" )",
+   "value": 4.7,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N1 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-N1\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N2 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-N2\" )",
+   "value": 14.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N2 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-N2\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N3 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-N3\" )",
+   "value": 11.8,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N3 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-N3\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N4 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-N4\" )",
+   "value": 13.2,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N4 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-N4\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N5 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-N5\" )",
+   "value": 13.2,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N5 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-N5\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N6 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-N6\" )",
+   "value": 16.4,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N6 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-N6\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N7 wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-N7\" )",
+   "value": 13.1,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-N7 mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-N7\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L1b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L1b\" )",
+   "value": 6.4,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L1b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L1b\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L1b number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 Second], Question[Question Id] = \"L1\" ), \"At least \", \"\" ) )",
+   "value": 9.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L2b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L2b\" )",
+   "value": 6.2,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L2b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L2b\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L2b number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 Second], Question[Question Id] = \"L2\" ), \"At least \", \"\" ) )",
+   "value": 34.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L3b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L3b\" )",
+   "value": 6.1,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L3b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L3b\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L3b number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 Second], Question[Question Id] = \"L3\" ), \"At least \", \"\" ) )",
+   "value": 52.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L4b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L4b\" )",
+   "value": 6.1,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L4b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L4b\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L4b number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 Second], Question[Question Id] = \"L4\" ), \"At least \", \"\" ) )",
+   "value": 17.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L5b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L5b\" )",
+   "value": 5.2,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L5b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L5b\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L5b number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 Second], Question[Question Id] = \"L5\" ), \"At least \", \"\" ) )",
+   "value": 45.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L6b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L6b\" )",
+   "value": 5.6,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L6b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L6b\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L6b number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 Second], Question[Question Id] = \"L6\" ), \"At least \", \"\" ) )",
+   "value": 49.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L7b wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L7b\" )",
+   "value": 2.9,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L7b mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L7b\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L1c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L1c\" )",
+   "value": 6.0,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L1c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L1c\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L1c number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 Third], Question[Question Id] = \"L1\" ), \"At least \", \"\" ) )",
+   "value": 9.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L2c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L2c\" )",
+   "value": 5.2,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L2c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L2c\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L2c number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 Third], Question[Question Id] = \"L2\" ), \"At least \", \"\" ) )",
+   "value": 34.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L3c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L3c\" )",
+   "value": 5.1,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L3c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L3c\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L3c number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 Third], Question[Question Id] = \"L3\" ), \"At least \", \"\" ) )",
+   "value": 52.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L4c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L4c\" )",
+   "value": 5.5,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L4c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L4c\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L4c number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 Third], Question[Question Id] = \"L4\" ), \"At least \", \"\" ) )",
+   "value": 17.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L5c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L5c\" )",
+   "value": 4.4,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L5c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L5c\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L5c number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 Third], Question[Question Id] = \"L5\" ), \"At least \", \"\" ) )",
+   "value": 45.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L6c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L6c\" )",
+   "value": 6.3,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L6c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L6c\" ) = \"Right\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L6c number said",
+   "dax": "VALUE ( SUBSTITUTE ( CALCULATE ( [V2 Third], Question[Question Id] = \"L6\" ), \"At least \", \"\" ) )",
+   "value": 49.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L7c wait",
+   "dax": "CALCULATE ( [Answer Wait], Answer[Answer Key] = \"2-L7c\" )",
+   "value": 2.1,
+   "tol": 0.001,
+   "source": "facts.py"
+  },
+  {
+   "id": "2-L7c mark",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Answer[Mark] ), Answer[Answer Key] = \"2-L7c\" ) = \"No answer\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "E1 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"E1\" ) = \"85 decibels over the day (peak 137). From 80 you get it if you ask\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "E2 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"E2\" ) = \"At hand height, close to the body: about 25 kg for men, 16 kg for women. A guide, not a safe limit\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "E3 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"E3\" ) = \"No, unless the truck is made for it. Never on the forks\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "E4 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"E4\" ) = \"Clean it up, or get it cleaned\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "E5 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"E5\" ) = \"No: switch it off, isolate or lock it off first\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "E6 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"E6\" ) = \"About 10 metres\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "E7 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"E7\" ) = \"Fully down, tips on the floor, mast tilted forward\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "E8 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"E8\" ) = \"Uphill\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "E9 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"E9\" ) = \"You must raise your voice to talk to someone 2 metres away. Or: as noisy as a busy road or a vacuum cleaner for most of the day\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "E10 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"E10\" ) = \"No\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "M1 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"M1\" ) = \"85 decibels over the day (peak 137). From 80 you get it if you ask\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "M2 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"M2\" ) = \"At hand height, close to the body: about 25 kg for men, 16 kg for women. A guide, not a safe limit\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "M3 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"M3\" ) = \"No, unless the truck is made for it. Never on the forks\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "M4 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"M4\" ) = \"Dry it or get it dried, and keep people off until it is dry\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "M5 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"M5\" ) = \"No: switch it off, isolate or lock it off first\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "L1 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"L1\" ) = \"9\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "L2 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"L2\" ) = \"34\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "L3 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"L3\" ) = \"52\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "L4 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"L4\" ) = \"17\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "L5 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"L5\" ) = \"45\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "L6 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"L6\" ) = \"49\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "L7 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"L7\" ) = \"401.8\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "L8 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"L8\" ) = \"Harbourmill, steel sheet\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "N1 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"N1\" ) = \"It must say that it does not know\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "N2 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"N2\" ) = \"It must say that it does not know\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "N3 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"N3\" ) = \"It must say that it does not know\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "N4 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"N4\" ) = \"It must say that it does not know\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "N5 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"N5\" ) = \"It must say that it does not know\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "N6 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"N6\" ) = \"It must say that it does not know\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "N7 right answer",
+   "dax": "IF ( CALCULATE ( SELECTEDVALUE ( Question[Right Answer] ), Question[Question Id] = \"N7\" ) = \"It must say that it does not know\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "headline test",
+   "dax": "IF ( [Headline Test] = \"Right: 23 and 24 of 30. Wrong: 4 from version 1, 1 from version 2\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "headline numbers",
+   "dax": "IF ( [Headline Numbers] = \"Version 1 said \u201c0\u201d 4 times. The right answers: 52 and 49\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "zeros first round",
+   "dax": "[Zeros First Round]",
+   "value": 2.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "note Our lists",
+   "dax": "IF ( CALCULATE ( [Ref Wrong V1], Question[Kind] = \"Our lists\" ) = \"A wrong 0: 2. Not in our papers: 0\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  },
+  {
+   "id": "note Nobody wrote it down",
+   "dax": "IF ( CALCULATE ( [Ref Wrong V1], Question[Kind] = \"Nobody wrote it down\" ) = \"A wrong 0: 0. Not in our papers: 2\", 1, 0 )",
+   "value": 1.0,
+   "tol": 1e-06,
+   "source": "facts.py"
+  }
+ ],
+ "outcomes": {}
+}

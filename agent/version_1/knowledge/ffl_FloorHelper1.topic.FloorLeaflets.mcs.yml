@@ -1,0 +1,7 @@
+mcs.metadata:
+  componentName: Floor Leaflets
+  description: This knowledge source provides information found in Floor Leaflets SharePoint.
+kind: KnowledgeSourceConfiguration
+source:
+  kind: SharePointSearchSource
+  site: https://YOUR-TENANT.sharepoint.com/sites/FactoryFloor/Floor%20Leaflets

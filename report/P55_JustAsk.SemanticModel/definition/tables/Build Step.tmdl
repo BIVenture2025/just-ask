@@ -1,0 +1,51 @@
+/// How the parts work together.
+table 'Build Step'
+	lineageTag: 71d966da-b38e-5c79-8419-a57081833515
+
+	column Order
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c3066c0b-ef9f-5855-a6c4-3dcae251977b
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Part
+		dataType: string
+		lineageTag: f494c067-f628-569f-baea-77953dfb76a3
+		summarizeBy: none
+		sourceColumn: Part
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'What it does'
+		dataType: string
+		lineageTag: d5ab7af1-79f3-5419-ba2d-08b78fdfb439
+		summarizeBy: none
+		sourceColumn: What it does
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Why it is there'
+		dataType: string
+		lineageTag: d8bcda59-9d14-5dff-9c4c-d89fdead3980
+		summarizeBy: none
+		sourceColumn: Why it is there
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Build Step' = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"Copilot Studio","The two versions of the assistant, tested in its test window","Nobody else can reach them"},{2,"SharePoint","Keeps the six leaflets and the four lists","The assistant reads what the factory already has"},{3,"Power Automate","Counts the rows of a list for version 2","A count comes from the list, not from the assistant"},{4,"This report","Reads a copy of the questions and answers","The public link does not touch the assistant"}},
+				    Result = #table(type table [Order = Int64.Type, Part = text, #"What it does" = text, #"Why it is there" = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

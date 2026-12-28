@@ -1,0 +1,43 @@
+/// Terms used in the report.
+table Word
+	lineageTag: d9d65fcc-b0ab-57f3-a1df-cdb49d2d0295
+
+	column Order
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d9848ed8-fa47-5106-8829-9d0155ac4675
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Term
+		dataType: string
+		lineageTag: 60d32854-141b-5e60-b5b2-85e7c544b30d
+		summarizeBy: none
+		sourceColumn: Term
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Meaning
+		dataType: string
+		lineageTag: 1e292e73-14de-5fdd-8b21-046bb279ef47
+		summarizeBy: none
+		sourceColumn: Meaning
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Word = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"Version 1","Has the leaflets and the lists. Told only to answer from them"},{2,"Version 2","Must name its leaflet, count with a flow, or say that it does not know"},{3,"No answer","It did not know, or Microsoft's safety filter blocked the question"},{4,"Wrong","Another fact, a missing key fact, or an answer that no paper of ours holds"}},
+				    Result = #table(type table [Order = Int64.Type, Term = text, Meaning = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

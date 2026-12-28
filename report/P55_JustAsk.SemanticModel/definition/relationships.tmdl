@@ -1,0 +1,4 @@
+relationship f444cf90-519b-599e-8f02-425786146082
+	fromColumn: Answer.'Question Id'
+	toColumn: Question.'Question Id'
+

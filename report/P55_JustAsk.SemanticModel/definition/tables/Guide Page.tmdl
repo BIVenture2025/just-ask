@@ -1,0 +1,51 @@
+/// What each page answers.
+table 'Guide Page'
+	lineageTag: 8d368b8a-2b6c-5a25-9feb-01b8eb285edf
+
+	column Order
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4a04b2f9-13c2-5634-bfe0-012a82e7a057
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Page
+		dataType: string
+		lineageTag: 7a8f0914-00ed-5e21-bcae-7a0e5f94570d
+		summarizeBy: none
+		sourceColumn: Page
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Question
+		dataType: string
+		lineageTag: 343fdd62-b9a8-5219-83cb-e87583d8aa4e
+		summarizeBy: none
+		sourceColumn: Question
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'How to use it'
+		dataType: string
+		lineageTag: bb9c5f7d-f07e-5df0-9dac-1d0664f55f5c
+		summarizeBy: none
+		sourceColumn: How to use it
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Guide Page' = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"The test","How often was each version right, silent or wrong?","Click a bar to see that kind of question."},{2,"Our numbers","Can it count what is in our lists?","Seven questions, each asked three times."},{3,"Every answer","What did it say, word for word?","Pick a question on the left."},{4,"Guide","What do the words mean, and what is made up?","Read this first if you are new."}},
+				    Result = #table(type table [Order = Int64.Type, Page = text, Question = text, #"How to use it" = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

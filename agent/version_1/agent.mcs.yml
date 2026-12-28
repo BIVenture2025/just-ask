@@ -1,0 +1,10 @@
+mcs.metadata:
+  componentName: Floor Helper 1
+kind: GptComponentMetadata
+instructions: You help the workers of a made-up bolt factory. Answer their questions from the safety leaflets and from the factory's lists.
+gptCapabilities:
+  webBrowsing: false
+
+aISettings:
+  model:
+    modelNameHint: GPT6Chat

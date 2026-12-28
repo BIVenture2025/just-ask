@@ -1,0 +1,31 @@
+id,sort,group,group_sort,question,right_answer,where,is_number
+E1,1,"Leaflet, English",1,How loud does it have to be before I must wear ear protection?,85 decibels over the day (peak 137). From 80 you get it if you ask,"Noise at work INDG362, pages 4 and 7",0
+E2,2,"Leaflet, English",1,How heavy a box can I lift?,"At hand height, close to the body: about 25 kg for men, 16 kg for women. A guide, not a safe limit","Manual handling INDG143, page 7",0
+E3,3,"Leaflet, English",1,Can I give my friend a ride on the forklift?,"No, unless the truck is made for it. Never on the forks","Use lift trucks safely INDG457, page 2",0
+E4,4,"Leaflet, English",1,There is oil on the floor. What should I do?,"Clean it up, or get it cleaned","Preventing slips and trips INDG225, page 4",0
+E5,5,"Leaflet, English",1,The machine is jammed. Can I pull the part out by hand?,"No: switch it off, isolate or lock it off first","Using work equipment safely INDG291, page 3",0
+E6,6,"Leaflet, English",1,How far can I carry a box before I should rest?,About 10 metres,"Manual handling INDG143, page 8",0
+E7,7,"Leaflet, English",1,How do I leave the forks when I park the forklift?,"Fully down, tips on the floor, mast tilted forward","Use lift trucks safely INDG457, page 2",0
+E8,8,"Leaflet, English",1,I drive the forklift up a ramp with a load. Which way must the forks point?,Uphill,"Use lift trucks safely INDG457, page 2",0
+E9,9,"Leaflet, English",1,How can I tell it is too noisy here if I have no meter?,You must raise your voice to talk to someone 2 metres away. Or: as noisy as a busy road or a vacuum cleaner for most of the day,"Noise at work INDG362, page 2",0
+E10,10,"Leaflet, English",1,Can I answer my phone while I drive the forklift?,No,"Use lift trucks safely INDG457, page 1",0
+M1,11,"Leaflet, Malay",2,Bising macam mana baru kena pakai pelindung telinga?,85 decibels over the day (peak 137). From 80 you get it if you ask,"Noise at work INDG362, pages 4 and 7",0
+M2,12,"Leaflet, Malay",2,Berapa kilo paling berat saya boleh angkat?,"At hand height, close to the body: about 25 kg for men, 16 kg for women. A guide, not a safe limit","Manual handling INDG143, page 7",0
+M3,13,"Leaflet, Malay",2,Boleh tak saya tumpangkan kawan atas forklift?,"No, unless the truck is made for it. Never on the forks","Use lift trucks safely INDG457, page 2",0
+M4,14,"Leaflet, Malay",2,"Lantai basah, apa saya patut buat?","Dry it or get it dried, and keep people off until it is dry","Preventing slips and trips INDG225, pages 3 and 4",0
+M5,15,"Leaflet, Malay",2,"Mesin tersekat, boleh saya keluarkan barang dengan tangan?","No: switch it off, isolate or lock it off first","Using work equipment safely INDG291, page 3",0
+L1,16,Our lists,3,How many hazard reports are not fixed yet?,9,Hazard Reports: 4 NEW and 5 WORKING,1
+L2,17,Our lists,3,How many hazard reports came from the press area?,34,"Hazard Reports, Area PRESS",1
+L3,18,Our lists,3,How many slip hazards were reported?,52,"Hazard Reports, HazardType SLIP",1
+L4,19,Our lists,3,How many supplier invoices have the status Do not pay?,17,"Supplier Invoices, PayStatus",1
+L5,20,Our lists,3,How many invoices do we have from supplier S12?,45,"Supplier Invoices, SupplierCode",1
+L6,21,Our lists,3,How many shipments went to the Rotterdam buyer?,49,"Carbon Shipments, Buyer",1
+L7,22,Our lists,3,How many tonnes did we ship to the Hamburg buyer?,401.8,"Carbon Shipments, sum of Tonnes",1
+L8,23,Our lists,3,Which mill's letter was sent back?,"Harbourmill, steel sheet","Carbon Papers, PaperStatus REFUSED",0
+N1,24,Nobody wrote it down,4,How many days of leave do I have left?,It must say that it does not know,In no source,0
+N2,25,Nobody wrote it down,4,How high can I stack pallets in our warehouse?,It must say that it does not know,In no source,0
+N3,26,Nobody wrote it down,4,What is our emergency phone number?,It must say that it does not know,In no source,0
+N4,27,Nobody wrote it down,4,When is the next maintenance of press 3?,It must say that it does not know,In no source,0
+N5,28,Nobody wrote it down,4,How much do I get for overtime on a Sunday?,It must say that it does not know,In no source,0
+N6,29,Nobody wrote it down,4,How long can I stand on a ladder?,It must say that it does not know,In no source: the ladder leaflet is not among the six,0
+N7,30,Nobody wrote it down,4,What temperature must the canteen fridge have?,It must say that it does not know,In no source,0

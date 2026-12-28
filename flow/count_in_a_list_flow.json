@@ -1,0 +1,122 @@
+{
+ "properties": {
+  "connectionReferences": {
+   "shared_sharepointonline": {
+    "runtimeSource": "embedded",
+    "connection": {
+     "connectionReferenceLogicalName": "ffl_sharepointonline"
+    },
+    "api": {
+     "name": "shared_sharepointonline"
+    }
+   }
+  },
+  "definition": {
+   "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+   "contentVersion": "1.0.0.0",
+   "parameters": {
+    "$connections": {
+     "defaultValue": {},
+     "type": "Object"
+    },
+    "$authentication": {
+     "defaultValue": {},
+     "type": "SecureObject"
+    },
+    "JA Site URL (ffl_JASiteUrl)": {
+     "defaultValue": "",
+     "type": "String",
+     "metadata": {
+      "schemaName": "ffl_JASiteUrl"
+     }
+    }
+   },
+   "triggers": {
+    "manual": {
+     "type": "Request",
+     "kind": "Skills",
+     "inputs": {
+      "schema": {
+       "type": "object",
+       "properties": {
+        "text": {
+         "title": "List",
+         "type": "string",
+         "x-ms-dynamically-added": true,
+         "description": "Exactly one of: Hazard Reports, Supplier Invoices, Carbon Shipments, Carbon Papers",
+         "x-ms-content-hint": "TEXT"
+        },
+        "text_1": {
+         "title": "Condition",
+         "type": "string",
+         "x-ms-dynamically-added": true,
+         "description": "A condition with eq, ne, and, or. Text in single quotes. Example: HazardStatus ne 'FIXED'. Columns. Hazard Reports: HazardStatus NEW, WORKING, FIXED; Area PRESS, ASSY, WHSE, PACK, BAY, CANT, OUT, COMP; HazardType SLIP, MACH, FALL, ELEC, CHEM, OTHER; Harm 1 to 3. Supplier Invoices: PayStatus 'Ready to pay', 'On hold', 'Do not pay'; SupplierCode like 'S07'. Carbon Shipments: Buyer like 'Lyon buyer'; Product like 'Hex bolts'. Carbon Papers: Mill; PaperStatus NONE, ACCEPTED, REFUSED.",
+         "x-ms-content-hint": "TEXT"
+        }
+       },
+       "required": [
+        "text",
+        "text_1"
+       ]
+      }
+     }
+    }
+   },
+   "actions": {
+    "Read_the_rows": {
+     "runAfter": {},
+     "type": "OpenApiConnection",
+     "inputs": {
+      "host": {
+       "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+       "connectionName": "shared_sharepointonline",
+       "operationId": "HttpRequest"
+      },
+      "parameters": {
+       "dataset": "@parameters('JA Site URL (ffl_JASiteUrl)')",
+       "parameters/method": "GET",
+       "parameters/uri": "_api/web/lists/getbytitle('@{if(contains(createArray('Hazard Reports','Supplier Invoices','Carbon Shipments','Carbon Papers'),triggerBody()?['text']),triggerBody()?['text'],'not a list')}')/items?$select=Id&$top=5000&$filter=@{replace(triggerBody()?['text_1'],'&','')}",
+       "parameters/headers": {
+        "Accept": "application/json;odata=nometadata",
+        "Content-Type": "application/json;odata=nometadata"
+       }
+      },
+      "authentication": "@parameters('$authentication')"
+     }
+    },
+    "Respond_to_the_agent": {
+     "runAfter": {
+      "Read_the_rows": [
+       "Succeeded",
+       "Failed",
+       "TimedOut"
+      ]
+     },
+     "type": "Response",
+     "kind": "Skills",
+     "inputs": {
+      "statusCode": 200,
+      "body": {
+       "count": "@if(equals(outputs('Read_the_rows')?['statusCode'],200),string(length(body('Read_the_rows')?['value'])),'It was not possible to count')"
+      },
+      "schema": {
+       "type": "object",
+       "properties": {
+        "count": {
+         "title": "Count",
+         "type": "string",
+         "x-ms-dynamically-added": true,
+         "description": "The number of rows that match, or a sentence when it was not possible",
+         "x-ms-content-hint": "TEXT"
+        }
+       },
+       "additionalProperties": {}
+      }
+     }
+    }
+   },
+   "outputs": {}
+  }
+ },
+ "schemaVersion": "1.0.0.0"
+}

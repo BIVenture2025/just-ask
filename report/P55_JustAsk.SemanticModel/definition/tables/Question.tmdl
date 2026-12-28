@@ -1,0 +1,92 @@
+/// The 30 questions, with the right answer written down before the test.
+table Question
+	lineageTag: 23e69a96-2706-5049-afa0-962d513bb8e6
+
+	column 'Question Id'
+		isKey
+		dataType: string
+		isHidden
+		lineageTag: 3f6bd9c5-d801-5260-9940-edec0fb240db
+		summarizeBy: none
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Question Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 73cc9985-61e4-5d11-949c-39530e8e5a79
+		summarizeBy: none
+		sourceColumn: sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kind
+		dataType: string
+		lineageTag: 62a09590-a4d5-5713-b759-fa4b55167004
+		summarizeBy: none
+		sourceColumn: group
+		sortByColumn: 'Kind Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Kind Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 67907424-053a-5a76-b472-ad2a3a4860da
+		summarizeBy: none
+		sourceColumn: group_sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column Question
+		dataType: string
+		lineageTag: 201e16c9-bcfe-568b-83f8-79a8cdf4a8ea
+		summarizeBy: none
+		sourceColumn: question
+		sortByColumn: 'Question Order'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Right Answer'
+		dataType: string
+		lineageTag: 81b97d24-40c2-5b1f-8333-f31233640c36
+		summarizeBy: none
+		sourceColumn: right_answer
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Where It Is'
+		dataType: string
+		lineageTag: d8d03d4f-bfd8-5169-80a1-b40bf2aead97
+		summarizeBy: none
+		sourceColumn: where
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Asks A Number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 842e5298-3adc-51b9-b1b6-327806e72268
+		summarizeBy: none
+		sourceColumn: is_number
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Question = m
+		mode: import
+		source =
+				let
+				    Packed = Text.Combine({
+				        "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"}),
+				    Source = Csv.Document(Binary.Decompress(Binary.FromText(Packed, BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"id", type text}, {"sort", Int64.Type}, {"group", type text}, {"group_sort", Int64.Type}, {"question", type text}, {"right_answer", type text}, {"where", type text}, {"is_number", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

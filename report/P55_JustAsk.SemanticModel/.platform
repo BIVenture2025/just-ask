@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "P55_JustAsk"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "29057c48-526b-5690-b67b-f44904082a91"
+  }
+}

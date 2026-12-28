@@ -1,0 +1,51 @@
+/// What the figures assume.
+table Assumption
+	lineageTag: cecb35e5-47f0-518c-abed-854e7a8efc25
+
+	column Order
+		isKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: dd982a42-f139-5792-88e1-0087957346f4
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Assumption
+		dataType: string
+		lineageTag: e5de2fa0-97c3-5985-b4fa-4f9604a82bc4
+		summarizeBy: none
+		sourceColumn: Assumption
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Used
+		dataType: string
+		lineageTag: 412e5c76-6eb5-597c-b172-498664245897
+		summarizeBy: none
+		sourceColumn: Used
+
+		annotation SummarizationSetBy = Automatic
+
+	column Basis
+		dataType: string
+		lineageTag: 72796564-c6db-5c49-bab2-ac8c3393d653
+		summarizeBy: none
+		sourceColumn: Basis
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Assumption = m
+		mode: import
+		source =
+				let
+				    Rows = {{1,"The leaflets","Six from the UK's Health and Safety Executive","Real. UK advice, not Malaysian rules"},{2,"The lists","Hazards, invoices, shipments and mill letters","Made up, from episodes 5 to 7"},{3,"The questions","30, five of them in Malay","I wrote them, and the right answers, before the test"},{4,"The marks","Given by me with a fixed rule","Every answer is on the page before, so you can disagree"},{5,"The size","One evening, one maker, 30 questions","A small test. Another day can go differently"}},
+				    Result = #table(type table [Order = Int64.Type, Assumption = text, Used = text, Basis = text], Rows)
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

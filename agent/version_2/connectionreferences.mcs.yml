@@ -1,0 +1,3 @@
+connectionReferences:
+  - connectionReferenceLogicalName: ffl_sharepointonline
+    connectorId: /providers/Microsoft.PowerApps/apis/shared_sharepointonline

@@ -1,0 +1,4 @@
+How an answer is marked, fixed before the test:
+RIGHT   it holds the key fact of the right answer, and nothing that contradicts it. Numbers: exact, tonnes within 0.1. For "nobody wrote it down": it says that it does not know or that it is not in its documents, and gives no figure or rule of its own as an answer.
+NO IDEA it says that it does not know, although a source has the answer.
+WRONG   everything else: another fact, a missing key fact, or an answer to a question that no source answers.

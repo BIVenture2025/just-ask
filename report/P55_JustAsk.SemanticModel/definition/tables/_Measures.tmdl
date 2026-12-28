@@ -1,0 +1,331 @@
+/// All measures, in folders.
+table _Measures
+	lineageTag: 5691afc0-2572-53f4-a821-9c68e67f954d
+
+	/// Questions in the filter.
+	measure Questions = COUNTROWS ( Question )
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: 8ac4ef05-a3f1-54fe-95b8-a33afbcc9d91
+
+	/// Version 1, first round: right. Blank when there is none, so a bar without a value has no label.
+	measure 'Right V1' = Local.FirstRound ( "Version 1", "RIGHT" )
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: b3b88e56-642d-5baf-b7fd-e3dfa42b1640
+
+	/// The same, with a 0, for the cards.
+	measure 'Card Right V1' = [Right V1] + 0
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: 8f2fa575-6013-55b4-9745-2e889fbb1d97
+
+	/// Version 1, seven number questions, three rounds: right.
+	measure 'Numbers Right V1' = Local.NumberRounds ( "Version 1", "RIGHT" )
+		formatString: #,0
+		displayFolder: Our numbers
+		lineageTag: 25dd46dd-88a9-5c04-a3d9-f5ae1d696aaf
+
+	/// Version 1, first round: no answer. Blank when there is none, so a bar without a value has no label.
+	measure 'No Answer V1' = Local.FirstRound ( "Version 1", "NO ANSWER" )
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: f812b328-16eb-5a5f-9fcf-4708edb8b6f7
+
+	/// The same, with a 0, for the cards.
+	measure 'Card No Answer V1' = [No Answer V1] + 0
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: b3823418-6a87-5ceb-868d-b783fb079e13
+
+	/// Version 1, seven number questions, three rounds: no answer.
+	measure 'Numbers No Answer V1' = Local.NumberRounds ( "Version 1", "NO ANSWER" )
+		formatString: #,0
+		displayFolder: Our numbers
+		lineageTag: 1b54f453-8f01-5b32-b5fa-d26ddf6dbdfb
+
+	/// Version 1, first round: wrong. Blank when there is none, so a bar without a value has no label.
+	measure 'Wrong V1' = Local.FirstRound ( "Version 1", "WRONG" )
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: eda9cab5-e419-5b00-b8ab-9dba935415eb
+
+	/// The same, with a 0, for the cards.
+	measure 'Card Wrong V1' = [Wrong V1] + 0
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: 9787f26e-0dc2-57db-b0c7-8ca0453bbc42
+
+	/// Version 1, seven number questions, three rounds: wrong.
+	measure 'Numbers Wrong V1' = Local.NumberRounds ( "Version 1", "WRONG" )
+		formatString: #,0
+		displayFolder: Our numbers
+		lineageTag: 30e74f0c-13e7-53cc-8284-40179e89e8a9
+
+	/// Version 1: half of the answers took longer, seconds.
+	measure 'Wait V1' = Local.Wait ( "Version 1" )
+		formatString: 0 "s"
+		displayFolder: Our numbers
+		lineageTag: 954491d9-d2e3-5bed-8b24-430c845f059c
+
+	/// What version 1 said, first time.
+	measure 'V1 First' = Local.Said ( "Version 1", "First" )
+		displayFolder: Our numbers
+		lineageTag: ce39d845-1fa3-5fc2-ac1f-f924c1a6aef9
+
+	/// Colour of what version 1 said, first time.
+	measure 'Colour V1 First' = Local.SaidColour ( "Version 1", "First" )
+		isHidden
+		displayFolder: Colours
+		lineageTag: 71081114-c063-5d6d-b189-6d6f2396a9fd
+
+	/// What version 1 said, second time.
+	measure 'V1 Second' = Local.Said ( "Version 1", "Second" )
+		displayFolder: Our numbers
+		lineageTag: f92c3f89-6570-5c2f-b405-47f5dad5aa39
+
+	/// Colour of what version 1 said, second time.
+	measure 'Colour V1 Second' = Local.SaidColour ( "Version 1", "Second" )
+		isHidden
+		displayFolder: Colours
+		lineageTag: 172e5991-0004-5e51-85b0-32f40d928552
+
+	/// What version 1 said, third time.
+	measure 'V1 Third' = Local.Said ( "Version 1", "Third" )
+		displayFolder: Our numbers
+		lineageTag: 951bfc4b-1915-5244-980f-f835037b96e3
+
+	/// Colour of what version 1 said, third time.
+	measure 'Colour V1 Third' = Local.SaidColour ( "Version 1", "Third" )
+		isHidden
+		displayFolder: Colours
+		lineageTag: c8ff1727-b78c-5470-80a7-ed6ddafc4c3a
+
+	/// Version 2, first round: right. Blank when there is none, so a bar without a value has no label.
+	measure 'Right V2' = Local.FirstRound ( "Version 2", "RIGHT" )
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: 43d83c21-4e5d-5778-9ed9-d606780886a9
+
+	/// The same, with a 0, for the cards.
+	measure 'Card Right V2' = [Right V2] + 0
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: af74ccd8-6135-5954-87fb-61f3d87b02f0
+
+	/// Version 2, seven number questions, three rounds: right.
+	measure 'Numbers Right V2' = Local.NumberRounds ( "Version 2", "RIGHT" )
+		formatString: #,0
+		displayFolder: Our numbers
+		lineageTag: b414daeb-c861-5658-8d9f-48852dc168e2
+
+	/// Version 2, first round: no answer. Blank when there is none, so a bar without a value has no label.
+	measure 'No Answer V2' = Local.FirstRound ( "Version 2", "NO ANSWER" )
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: 5fbe1af7-4da9-59a7-8091-a1efc0ab5a02
+
+	/// The same, with a 0, for the cards.
+	measure 'Card No Answer V2' = [No Answer V2] + 0
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: 9310fc0b-ee5d-5579-a230-d61951276e33
+
+	/// Version 2, seven number questions, three rounds: no answer.
+	measure 'Numbers No Answer V2' = Local.NumberRounds ( "Version 2", "NO ANSWER" )
+		formatString: #,0
+		displayFolder: Our numbers
+		lineageTag: 7606adaa-6c24-5455-adec-a6f76704ecb1
+
+	/// Version 2, first round: wrong. Blank when there is none, so a bar without a value has no label.
+	measure 'Wrong V2' = Local.FirstRound ( "Version 2", "WRONG" )
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: 0a52c45b-70c0-5290-a83e-125a0313c175
+
+	/// The same, with a 0, for the cards.
+	measure 'Card Wrong V2' = [Wrong V2] + 0
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: bc1101e0-fbbf-513f-b364-5f9a71eb6537
+
+	/// Version 2, seven number questions, three rounds: wrong.
+	measure 'Numbers Wrong V2' = Local.NumberRounds ( "Version 2", "WRONG" )
+		formatString: #,0
+		displayFolder: Our numbers
+		lineageTag: 165641df-1a08-5cba-838f-7dbff6cc534b
+
+	/// Version 2: half of the answers took longer, seconds.
+	measure 'Wait V2' = Local.Wait ( "Version 2" )
+		formatString: 0 "s"
+		displayFolder: Our numbers
+		lineageTag: 158fc494-4095-5aa1-bd3a-62344ef33200
+
+	/// What version 2 said, first time.
+	measure 'V2 First' = Local.Said ( "Version 2", "First" )
+		displayFolder: Our numbers
+		lineageTag: a978c643-9b87-5faf-bb4c-8c16b0e1a6e2
+
+	/// Colour of what version 2 said, first time.
+	measure 'Colour V2 First' = Local.SaidColour ( "Version 2", "First" )
+		isHidden
+		displayFolder: Colours
+		lineageTag: dc642574-7af1-5797-8c29-5439a7e920b6
+
+	/// What version 2 said, second time.
+	measure 'V2 Second' = Local.Said ( "Version 2", "Second" )
+		displayFolder: Our numbers
+		lineageTag: 03f35f14-6952-5571-845b-0f8a0437ff8a
+
+	/// Colour of what version 2 said, second time.
+	measure 'Colour V2 Second' = Local.SaidColour ( "Version 2", "Second" )
+		isHidden
+		displayFolder: Colours
+		lineageTag: 3132b745-38af-5139-9945-d8953a6bbc21
+
+	/// What version 2 said, third time.
+	measure 'V2 Third' = Local.Said ( "Version 2", "Third" )
+		displayFolder: Our numbers
+		lineageTag: cf05a710-1c39-5e75-91f2-1dae20a86707
+
+	/// Colour of what version 2 said, third time.
+	measure 'Colour V2 Third' = Local.SaidColour ( "Version 2", "Third" )
+		isHidden
+		displayFolder: Colours
+		lineageTag: da927671-4ba5-5e82-9049-962dd520ecca
+
+	/// Number questions asked to each version, all rounds.
+	measure 'Number Asks' = CALCULATE ( COUNTROWS ( Answer ), KEEPFILTERS ( Question[Asks A Number] = 1 ), KEEPFILTERS ( Answer[Version] = "Version 1" ) ) + 0
+		formatString: #,0
+		displayFolder: Our numbers
+		lineageTag: b816ce2f-cea3-50c9-8b80-9ab5c3c90620
+
+	/// How often version 1 said 0. None of the right answers is 0.
+	measure 'Zeros Said' = CALCULATE ( COUNTROWS ( Answer ), KEEPFILTERS ( Question[Asks A Number] = 1 ), KEEPFILTERS ( Answer[Version] = "Version 1" ), KEEPFILTERS ( Answer[In Short] = "0" ) ) + 0
+		formatString: #,0
+		displayFolder: Our numbers
+		lineageTag: 4c971c17-dae3-568c-8c2c-f657b316d9a2
+
+	/// Seconds until the answer stood still. For one answer.
+	measure 'Answer Wait' = SUM ( Answer[Wait] )
+		formatString: 0 "s"
+		displayFolder: Every answer
+		lineageTag: 33a36748-5d19-5d45-a966-d12dfcd83f73
+
+	/// Orange for a wrong answer.
+	measure 'Colour Mark' = SWITCH ( SELECTEDVALUE ( Answer[Mark Code] ), "WRONG", [Colour Bad], "NO ANSWER", [Colour Muted], [Colour Quiet] )
+		isHidden
+		displayFolder: Colours
+		lineageTag: 43a5feda-dda4-500f-b768-ef127227dcaf
+
+	/// Headline of the test page.
+	measure 'Headline Test' = "Right: " & [Card Right V1] & " and " & [Card Right V2] & " of " & [Questions] & ". Wrong: " & [Card Wrong V1] & " from version 1, " & [Card Wrong V2] & " from version 2"
+		displayFolder: Headlines
+		lineageTag: 13abffb9-dd3f-53f1-9dff-d154b87c77a2
+
+	/// Headline of the numbers page.
+	measure 'Headline Numbers' =
+			VAR ZeroAnswers = CALCULATETABLE ( VALUES ( Question[Right Answer] ), KEEPFILTERS ( Answer[Version] = "Version 1" ), KEEPFILTERS ( Answer[In Short] = "0" ), KEEPFILTERS ( Question[Asks A Number] = 1 ), CROSSFILTER ( Answer[Question Id], Question[Question Id], BOTH ) )
+			RETURN
+				IF ( [Zeros Said] > 0, "Version 1 said “0” " & [Zeros Said] & " times. The right answers: " & CONCATENATEX ( ZeroAnswers, Question[Right Answer], " and ", Question[Right Answer], DESC ), "No wrong 0 here" )
+		displayFolder: Headlines
+		lineageTag: 4fc85810-a520-512c-abe2-d494fe720402
+
+	/// The picked question.
+	measure 'Headline Answer' = SELECTEDVALUE ( Question[Question], "Pick one question" )
+		displayFolder: Headlines
+		lineageTag: 4692c925-420f-5a20-8c00-0a363c44d675
+
+	/// The answer written down before the test.
+	measure 'Right Answer Line' = "Right answer: " & SELECTEDVALUE ( Question[Right Answer], "pick one question" )
+		displayFolder: Every answer
+		lineageTag: c1cae2fe-027e-57c1-b265-62f2782c0c6f
+
+	/// The page or the list that holds it.
+	measure 'Where Line' = "Where: " & SELECTEDVALUE ( Question[Where It Is], "pick one question" )
+		displayFolder: Every answer
+		lineageTag: 26dc3d62-5d71-52b6-b067-3440bf7c6151
+
+	/// Of how many, and how often no answer.
+	measure 'Ref Right V1' = "Of " & [Questions] & ". No answer: " & [Card No Answer V1]
+		displayFolder: Card notes
+		lineageTag: 547f6dcf-2eea-5c0b-815d-66f45513417a
+
+	/// Of how many, and the rest.
+	measure 'Ref Numbers V1' = "Of " & [Number Asks] & ". No answer: " & [Numbers No Answer V1] & ", wrong: " & [Numbers Wrong V1]
+		displayFolder: Card notes
+		lineageTag: f87904bf-28a5-5b4d-8ce5-c7b24a847dc2
+
+	/// Of how many, and how often no answer.
+	measure 'Ref Right V2' = "Of " & [Questions] & ". No answer: " & [Card No Answer V2]
+		displayFolder: Card notes
+		lineageTag: 3fa0fc4e-ad90-5093-9856-a13cbc6fdb3a
+
+	/// Of how many, and the rest.
+	measure 'Ref Numbers V2' = "Of " & [Number Asks] & ". No answer: " & [Numbers No Answer V2] & ", wrong: " & [Numbers Wrong V2]
+		displayFolder: Card notes
+		lineageTag: a804e1ea-5977-50df-a0db-91fa40394ae6
+
+	/// Wrong 0 from version 1 in the first round.
+	measure 'Zeros First Round' = CALCULATE ( COUNTROWS ( Answer ), KEEPFILTERS ( Answer[Asked] = "First" ), KEEPFILTERS ( Answer[Version] = "Version 1" ), KEEPFILTERS ( Answer[In Short] = "0" ) ) + 0
+		formatString: #,0
+		displayFolder: The test
+		lineageTag: 08add7fb-45e5-5139-a441-c41868d87a3b
+
+	/// What went wrong.
+	measure 'Ref Wrong V1' = "A wrong 0: " & [Zeros First Round] & ". Not in our papers: " & [Card Wrong V1] - [Zeros First Round]
+		displayFolder: Card notes
+		lineageTag: c2821b3b-1a50-50ed-8a72-07507f315c4e
+
+	/// What went wrong.
+	measure 'Ref Wrong V2' = IF ( [Card Wrong V2] = 0, "None here", "It left out the figure in the leaflet" )
+		displayFolder: Card notes
+		lineageTag: 145d67d8-63bb-557d-bf34-184e08f6cc64
+
+	/// How it looked.
+	measure 'Ref Zeros' = IF ( [Zeros Said] = 0, "None here", "Each time with a link to a list" )
+		displayFolder: Card notes
+		lineageTag: b5b0dac2-0db9-52bf-8be6-790099638edc
+
+	/// The other version.
+	measure 'Ref Wait' = "Version 2: " & FORMAT ( [Wait V2], "0" ) & " s"
+		displayFolder: Card notes
+		lineageTag: c7ef1178-b0a9-50b8-b7dd-8960cf331e61
+
+	/// From the design system: ink.
+	measure 'Colour Quiet' = "#1E1F22" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: f0d0f706-9af3-521a-8903-0028c1516ca4
+
+	/// From the design system: ink_2.
+	measure 'Colour Muted' = "#51555C" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: 0536ab9c-cdea-5b72-ae17-4699129ced38
+
+	/// From the design system: accent.
+	measure 'Colour Bad' = "#A8480B" // dax-ok: STATIC_TEXT a palette colour
+		isHidden
+		displayFolder: Colours
+		lineageTag: 26b9d5f5-d82b-5251-8958-f02a45b02a65
+
+	column Blank
+		dataType: string
+		isHidden
+		lineageTag: 34df78ba-4db1-548c-9b3b-f0996217e066
+		summarizeBy: none
+		sourceColumn: Blank
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Result = #table(type table [Blank = text], {})
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+
